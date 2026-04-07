@@ -1,0 +1,21 @@
+{
+  "name": "Ngôn ngữ là thế giới của bạn",
+  "short_name": "Ngôn ngữ",
+  "description": "Dịch thuật, Luyện nói và Thực hành đa ngôn ngữ.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#58cc02",
+  "icons": [
+    {
+      "src": "https://img.icons8.com/clouds/100/000000/google-earth.png",
+      "sizes": "100x100",
+      "type": "image/png"
+    },
+    {
+      "src": "https://img.icons8.com/clouds/500/000000/google-earth.png",
+      "sizes": "500x500",
+      "type": "image/png"
+    }
+  ]
+}
